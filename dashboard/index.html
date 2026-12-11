@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar: pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app" id="app" aria-busy="true">
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><i></i></span>
+      <div class="brand-text">
+        <h1>Token Radar</h1>
+        <p>Pre-token protocols, ranked by what a token could be worth</p>
+      </div>
+    </div>
+    <dl class="topmeta" id="topmeta"></dl>
+  </header>
+
+  <section class="kpis" id="kpis" aria-label="Board summary"></section>
+
+  <section class="panel modelbar" id="modelbar" aria-labelledby="model-title"></section>
+
+  <div class="grid">
+    <div class="col-main">
+
+      <section class="panel map-panel" aria-labelledby="map-title">
+        <div class="panel-head">
+          <h2 id="map-title">Value map</h2>
+          <p class="meta">TVL across, implied value up, both on a log scale</p>
+          <ul class="legend" id="legend"></ul>
+        </div>
+        <div class="map" id="map"></div>
+      </section>
+
+      <section class="panel board-panel" aria-labelledby="board-title">
+        <div class="panel-head board-head">
+          <div class="title-row">
+            <h2 id="board-title">The board</h2>
+            <span class="meta" id="board-note"></span>
+          </div>
+          <div class="controls" id="controls"></div>
+        </div>
+        <div class="table-wrap" id="table-wrap"></div>
+      </section>
+
+    </div>
+
+    <aside class="col-side">
+      <section class="panel detail" id="detail" aria-live="polite"></section>
+    </aside>
+  </div>
+
+  <footer class="foot">
+    <p>Implied value is this radar's estimate from the snapshot's own figures: it is not a price, an offer or a promise that any token is issued. A protocol that records no token may still have one outside DefiLlama's record.</p>
+  </footer>
+
+</div>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
